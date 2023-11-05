@@ -18,4 +18,10 @@ git clone github.com/Shinobubu/Home_Nozzle.git
 endstop_pin: !PG14
 position_feedrate: 200 
 start_position: 320,0,50 # position of your Nozzle Endstop including the z starting point
+
+pre_gcode:
+; Add Gcode for your wipe or nozzle prep work here
+
+post_gcode:
+; Gcode to execute after Nozzle homing
 ```

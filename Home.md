@@ -28,3 +28,6 @@ post_gcode:
 [stepper_z]
 position_endstop: 0 ; now that we're using the Nozzle as the endstop point position_endstop should be 0
 ```
+
+# Setup
+TODO: Yeah it's TODO.

@@ -24,4 +24,7 @@ pre_gcode:
 
 post_gcode:
 ; Gcode to execute after Nozzle homing
+
+[stepper_z]
+position_endstop: 0 ; now that we're using the Nozzle as the endstop point position_endstop should be 0
 ```

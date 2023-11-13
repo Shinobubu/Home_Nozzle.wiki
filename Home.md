@@ -31,3 +31,7 @@ position_endstop: 0 ; now that we're using the Nozzle as the endstop point posit
 
 # Setup
 TODO: Yeah it's TODO.
+
+For Beacon Users:
++ Always Bed scan at the nozzle temperature that you calibrated with.  ( for example 140c ) Since the thermal expansion of the nozzle will skew the scan results
++ It is recommended to design your printer with a nozzle cleaning system. And better if you have a way to polish the nozzle's tip like Bambu Lab X1C.

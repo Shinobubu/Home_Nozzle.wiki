@@ -35,3 +35,7 @@ TODO: Yeah it's TODO.
 For Beacon Users:
 + Always Bed scan at the nozzle temperature that you calibrated with.  ( for example 140c ) Since the thermal expansion of the nozzle will skew the scan results
 + It is recommended to design your printer with a nozzle cleaning system. And better if you have a way to polish the nozzle's tip like Bambu Lab X1C.
+
+
+![IMG_6131](https://github.com/Shinobubu/Home_Nozzle/assets/14949931/ba101bb9-f9b5-4827-ac23-3cac8f219ba7)
+(Bambu Style Nozzle wipe and polisher)

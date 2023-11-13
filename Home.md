@@ -39,3 +39,15 @@ For Beacon Users:
 
 ![IMG_6131](https://github.com/Shinobubu/Home_Nozzle/assets/14949931/ba101bb9-f9b5-4827-ac23-3cac8f219ba7)
 (Bambu Style Nozzle wipe and polisher)
+
+Pseudo PRINT_START Procedure:
+
++ Warm up nozzle for cleaning
++ Clean nozzle
++ Set Hot end to Bed leveling temperature (The temp used when using BEACON_CALIBRATION)
++ HOME_NOZZLE
++ Perform Auto Bed Leveling
++ Warm up nozzle to Printing Temperature
++ Wipe nozzle
++ HOME_NOZZLE  (We're now using the nozzle's offset at it's printing temperature)
++ Begin Printing the model.
